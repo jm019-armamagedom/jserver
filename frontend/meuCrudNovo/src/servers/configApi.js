@@ -1,0 +1,1 @@
+export const API_URL = "https://short-bottles-agree.loca.lt";
