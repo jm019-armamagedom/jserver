@@ -11,7 +11,7 @@ export default function App() {
   return (
     <NavigationContainer>
       <Stack.Navigator>
-        <Stack.Screen name="Home" component={HomeScreen} />
+        <Stack.Screen name="Tela de inicio" component={HomeScreen} />
         <Stack.Screen name="AddEdit" component={AddEditScreen} />
       </Stack.Navigator>
     </NavigationContainer>

@@ -1,1 +1,1 @@
-export const API_URL = "https://short-bottles-agree.loca.lt";
+export const API_URL = "https://wise-bananas-lick.loca.lt";
